@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add your real domain after launch, for example:
+# Sitemap: https://example.com/sitemap.xml

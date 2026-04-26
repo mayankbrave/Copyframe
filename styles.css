@@ -1,0 +1,259 @@
+:root {
+  --bg: #f4f1ea;
+  --ink: #1c1a18;
+  --muted: #6a635b;
+  --line: #d6d0c7;
+  --card: #faf7f2;
+  --accent: #2f6a54;
+  --radius: 14px;
+  --shadow: 0 10px 30px rgba(28, 26, 24, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 20%, rgba(47, 106, 84, 0.08), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(47, 106, 84, 0.05), transparent 38%),
+    var(--bg);
+}
+
+.page {
+  width: min(760px, 92vw);
+  margin: 12vh auto;
+}
+
+.hero {
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  margin-bottom: 0.9rem;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-size: clamp(2rem, 6vw, 4.1rem);
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.subtext {
+  margin-top: 0.95rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.support {
+  margin-top: 0.8rem;
+}
+
+.support a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.support a:hover {
+  border-bottom-color: var(--accent);
+}
+
+.extract-form {
+  margin: 2.2rem auto 0;
+  width: min(640px, 100%);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.7rem;
+}
+
+.extract-form input,
+.extract-form button {
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  font: inherit;
+  padding: 0.9rem 1rem;
+}
+
+.extract-form input {
+  background: #fff;
+  color: var(--ink);
+}
+
+.extract-form input:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent) 60%, white);
+  outline-offset: 1px;
+}
+
+.extract-form button {
+  cursor: pointer;
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+  transition: transform 150ms ease, filter 150ms ease;
+}
+
+.extract-form button:hover {
+  filter: brightness(1.06);
+}
+
+.extract-form button:active {
+  transform: translateY(1px);
+}
+
+.message {
+  min-height: 1.4rem;
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.micro {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.result {
+  margin-top: 2.3rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 4px);
+  background: var(--card);
+  box-shadow: var(--shadow);
+  padding: 1.2rem 1.15rem;
+  animation: reveal 280ms ease-out;
+}
+
+.result h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.result-site {
+  color: var(--muted);
+  margin: 0.35rem 0 0.9rem;
+  word-break: break-all;
+}
+
+.file-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.insight {
+  margin-top: 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 4px);
+  background: #fff;
+  padding: 1rem 1.15rem;
+}
+
+.insight h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.insight-text {
+  margin: 0.4rem 0 0.8rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.audience-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.7rem;
+}
+
+.audience-form select,
+.audience-form button {
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  font: inherit;
+  padding: 0.85rem 0.95rem;
+}
+
+.audience-form select {
+  background: #fff;
+  color: var(--ink);
+}
+
+.audience-form button {
+  cursor: pointer;
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.audience-form button:hover {
+  filter: brightness(1.06);
+}
+
+.site-footer {
+  margin-top: 1.3rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.site-footer p {
+  margin: 0.18rem 0;
+}
+
+.footer-note {
+  max-width: 62ch;
+  margin-inline: auto;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    margin: 9vh auto;
+  }
+
+  .extract-form {
+    grid-template-columns: 1fr;
+  }
+
+  .audience-form {
+    grid-template-columns: 1fr;
+  }
+}

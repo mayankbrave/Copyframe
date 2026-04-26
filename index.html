@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copyframe | Minimal Design Extraction</title>
+  <meta name="description" content="Paste a website URL and get a minimal design system starter export in seconds." />
+  <meta name="theme-color" content="#f4f1ea" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Copyframe | Minimal Design Extraction" />
+  <meta property="og:description" content="One URL in. A clean system out." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Copyframe | Minimal Design Extraction" />
+  <meta name="twitter:description" content="One URL in. A clean system out." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">Minimal Design Extraction</p>
+      <h1 id="title">One URL in.<br />A clean system out.</h1>
+      <p class="subtext">Built to help people ship better interfaces, simply.</p>
+
+      <form id="extract-form" class="extract-form" novalidate>
+        <label for="url" class="sr-only">Website URL</label>
+        <input
+          id="url"
+          name="url"
+          type="url"
+          inputmode="url"
+          autocomplete="off"
+          placeholder="https://example.com"
+          required
+        />
+        <button type="submit">Extract</button>
+      </form>
+
+      <p id="message" class="message" aria-live="polite"></p>
+      <p class="micro">No signup. No payment. Built for speed and clarity.</p>
+
+      <div class="support">
+        <a href="https://buymeacoffee.com/maybamaniya" target="_blank" rel="noopener noreferrer">Support this mission</a>
+      </div>
+    </section>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <h2>Export Ready</h2>
+      <p class="result-site" id="result-site"></p>
+      <ul class="file-list">
+        <li>variables.css</li>
+        <li>design-tokens.json</li>
+        <li>preview.html</li>
+      </ul>
+    </section>
+
+    <section class="insight" aria-labelledby="insight-title">
+      <h2 id="insight-title">Help me understand who this helps</h2>
+      <p class="insight-text">No signup. Just one answer so I can build this for real people.</p>
+      <form id="audience-form" class="audience-form" novalidate>
+        <label for="role" class="sr-only">Your role</label>
+        <select id="role" name="role" required>
+          <option value="">I am a...</option>
+          <option value="designer">Designer</option>
+          <option value="developer">Developer</option>
+          <option value="founder">Founder</option>
+          <option value="student">Student</option>
+          <option value="other">Other</option>
+        </select>
+        <button type="submit">Share</button>
+      </form>
+      <p id="audience-message" class="message" aria-live="polite"></p>
+    </section>
+
+    <footer class="site-footer">
+      <p>Copyframe · <span id="year"></span></p>
+      <p class="footer-note">For design inspiration and prototyping. Respect brands and applicable laws.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
